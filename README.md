@@ -25,7 +25,7 @@ A Model Context Protocol (MCP) ecosystem featuring a SQL-backed Notes Manager an
 ### 2. Installation
 ```bash
 # Clone the repo
-git clone <your-repo-url>
+git clone https://github.com/satyam969/Notes-MCP.git
 cd MCP
 
 # Create virtual environment
