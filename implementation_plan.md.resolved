@@ -1,0 +1,31 @@
+# Implementation Plan - Notes Manager MCP Server & Client
+
+Building a Model Context Protocol (MCP) server that manages notes in an SQLite database, along with a client to interact with it.
+
+## Proposed Changes
+
+### Notes Manager MCP Server (Python/FastMCP)
+A Python server that supports both Stdio (local) and SSE (remote) transports.
+
+#### [NEW] [server/server.py](file:///C:/Users/satya/Desktop/MCP/server/server.py)
+Uses `FastMCP` to define tools and provide an SSE interface.
+
+#### [NEW] [server/Dockerfile](file:///C:/Users/satya/Desktop/MCP/server/Dockerfile)
+To containerize the server for free hosting on platforms like Render or Hugging Face.
+
+### MCP Client (Python + Remote SSE)
+A CLI client that connects to the remote MCP server URL.
+
+#### [NEW] [client/client.py](file:///C:/Users/satya/Desktop/MCP/client/client.py)
+Uses `mcp` SDK with `SseServerTransport` to communicate with the hosted server.
+
+## Verification Plan
+
+### Automated Tests
+- Integration tests against the local server.
+- Connectivity tests against the deployed SSE endpoint.
+
+### Remote Deployment
+1. Push to GitHub.
+2. Connect to Render as a Web Service.
+3. Use the free tier.

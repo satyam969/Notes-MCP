@@ -1,0 +1,4 @@
+groq
+mcp[all]
+python-dotenv
+httpx
